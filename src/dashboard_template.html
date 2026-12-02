@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working capital</title><script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>body{margin:0;background:#F7F8FB;color:#1F2430;font-family:Calibri,"Segoe UI",Arial,sans-serif}header{background:#1E2761;color:#fff;padding:22px 32px}header h1{margin:0;font-family:Cambria,Georgia,serif;font-size:28px}header p{margin:6px 0 0;color:#CADCFC;font-size:14px;max-width:1100px}
+.wrap{padding:20px 32px;display:grid;grid-template-columns:300px 1fr;gap:16px}.card{background:#fff;border:1px solid #E3E7EE;border-radius:10px;padding:16px;margin-bottom:14px}
+.f{font-size:13px;margin-bottom:12px}.f label{display:flex;justify-content:space-between}.f input{width:100%}.f b{color:#1E2761}select{font:inherit;width:100%;padding:5px}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.k .v{font-family:Cambria,Georgia,serif;font-size:24px;font-weight:700;color:#1E2761}.k .s{color:#5B6475;font-size:13px}.note{color:#5B6475;font-size:12px}button{font:inherit;padding:6px 10px;border:none;border-radius:6px;background:#1E2761;color:#fff}</style></head><body>
+<header><h1>How much cash will working capital absorb?</h1><p>Receivables, inventory and payables from each company's statements (last four fiscal years). Pick a company, set growth and target days, and see the cash need for the next three years.</p></header>
+<div class="wrap"><div><div class="card"><select id="sel"></select></div><div class="card">
+<div class="f"><label>Revenue growth a year <b id="gv"></b></label><input id="g" type="range" min="-0.1" max="0.4" step="0.01"></div>
+<div class="f"><label>DSO target <b id="dsov"></b></label><input id="dso" type="range" min="0" max="200" step="1"></div>
+<div class="f"><label>DIO target <b id="diov"></b></label><input id="dio" type="range" min="0" max="400" step="1"></div>
+<div class="f"><label>DPO target <b id="dpov"></b></label><input id="dpo" type="range" min="0" max="250" step="1"></div>
+<button id="reset">Reset to last year</button><p class="note">Defaults: last year's days and the company's recent growth (capped at -10% to +25%).</p></div></div>
+<div><div class="card kp" id="kp"></div><div class="card"><div id="hist" style="height:320px"></div></div><div class="card"><div id="fc" style="height:300px"></div></div></div></div>
+<script>
+const D = __DATA__;
+function forecast(last, g, cr, d) { const out = []; let prev = last.ar + last.inv - last.ap, rev = last.rev;
+  for (let k = 1; k <= 3; k++) { rev *= 1 + g; const cogs = rev * cr, w = rev * d.dso / 365 + cogs * d.dio / 365 - cogs * d.dpo / 365; out.push({year: k, nwc: w, cash_need: w - prev}); prev = w; } return out; }
+const $ = id => document.getElementById(id), bn = v => (v / 1e9).toFixed(1);
+for (const r of D.rows) { const o = document.createElement("option"); o.value = r.t; o.textContent = `${r.n} (${r.t})`; $("sel").appendChild(o); }
+$("sel").value = D.featured;
+function setDef() { const r = D.rows.find(x => x.t === $("sel").value), l = r.years[r.years.length - 1]; $("g").value = r.g; $("dso").value = l.dso; $("dio").value = l.dio; $("dpo").value = l.dpo; }
+function render() {
+  const r = D.rows.find(x => x.t === $("sel").value), l = r.years[r.years.length - 1], g = +$("g").value, d = {dso: +$("dso").value, dio: +$("dio").value, dpo: +$("dpo").value};
+  $("gv").textContent = (g * 100).toFixed(0) + "%"; for (const k of ["dso", "dio", "dpo"]) $(k + "v").textContent = d[k].toFixed(0) + " days";
+  const F = forecast(l, g, r.cr, d), tot = F.reduce((a, x) => a + x.cash_need, 0), hold = forecast(l, g, r.cr, {dso: l.dso, dio: l.dio, dpo: l.dpo}).reduce((a, x) => a + x.cash_need, 0);
+  $("kp").innerHTML = [["Cash conversion cycle", l.ccc.toFixed(0) + " days", `target ${(d.dso + d.dio - d.dpo).toFixed(0)} days`], ["Working capital today", bn(l.nwc) + "bn", r.cur],
+    ["3-year cash need", bn(tot) + "bn", tot >= 0 ? "absorbed" : "released"], ["vs holding last year's days", bn(hold - tot) + "bn", "freed by the targets"]]
+    .map(([a, b, c]) => `<div class="k"><div class="s">${a}</div><div class="v">${b}</div><div class="s">${c}</div></div>`).join("");
+  const x = r.years.map(y => y.date.slice(0, 4));
+  Plotly.react("hist", [{x, y: r.years.map(y => y.dso), name: "DSO", type: "bar", marker: {color: "#2E86AB"}}, {x, y: r.years.map(y => y.dio), name: "DIO", type: "bar", marker: {color: "#C9A227"}},
+    {x, y: r.years.map(y => -y.dpo), name: "minus DPO", type: "bar", marker: {color: "#1E7F5C"}}, {x, y: r.years.map(y => y.ccc), name: "CCC", mode: "lines+markers", line: {color: "#1E2761", width: 3}}],
+    {barmode: "relative", title: {text: "Cash conversion cycle (days)", font: {size: 15}}, margin: {l: 50, r: 15, t: 40, b: 40}, paper_bgcolor: "white", plot_bgcolor: "white"}, {displayModeBar: false});
+  Plotly.react("fc", [{x: F.map(f => "Year +" + f.year), y: F.map(f => f.cash_need / 1e9), type: "bar", marker: {color: "#1E2761"}, text: F.map(f => bn(f.cash_need)), textposition: "outside"}],
+    {title: {text: `Cash absorbed by working capital (${r.cur} bn)`, font: {size: 15}}, margin: {l: 50, r: 15, t: 40, b: 40}, paper_bgcolor: "white", plot_bgcolor: "white"}, {displayModeBar: false});
+}
+setDef(); render(); $("sel").addEventListener("input", () => { setDef(); render(); }); for (const k of ["g", "dso", "dio", "dpo"]) $(k).addEventListener("input", render);
+$("reset").addEventListener("click", () => { setDef(); render(); }); window.__api = {forecast, rows: D.rows};
+</script></body></html>

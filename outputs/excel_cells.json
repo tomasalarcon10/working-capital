@@ -1,0 +1,454 @@
+{
+ "NVDA": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "INTC": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "TSM": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "005930.KS": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "000660.KS": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "ASML": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "MSFT": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "ORCL": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "IBM": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "PLTR": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "SAP": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "TCS.NS": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "V": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "MA": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "GOOGL": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "META": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "AMZN": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "NFLX": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "SPOT": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "0700.HK": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "PDD": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "MELI": {
+  "ccc_last": "Cycle!C5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "AAPL": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "SONY": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "TSLA": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "TM": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "RACE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "ITX.MC": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "MC.PA": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "DIS": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "PFE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "AZN": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "NVS": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "NVO": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "KO": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "OR.PA": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "XOM": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "CVX": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "PBR": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "EC": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "SHEL": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "TTE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "BP": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "2222.SR": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "0857.HK": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "RELIANCE.NS": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "BHP": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "VALE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "2010.SR": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "GE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "SIE.DE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "AIR.PA": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "AMX": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "7010.SR": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "2082.SR": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "EMAAR.AE": {
+  "ccc_last": "Cycle!E5",
+  "nwc_change": "Cycle!B8",
+  "ok": "Cycle!B15",
+  "hold": "Forecast!C12",
+  "best": "Forecast!G12",
+  "peer": "Forecast!K12"
+ },
+ "_db": {
+  "median_ccc": "H88",
+  "neg": "H89"
+ }
+}
